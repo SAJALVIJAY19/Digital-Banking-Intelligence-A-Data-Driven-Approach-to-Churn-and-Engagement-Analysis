@@ -420,11 +420,11 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 
 ## 📧 Contact
 
-**Your Name**  
-📧 Email: your.email@example.com  
-💼 LinkedIn: [linkedin.com/in/yourprofile](https://linkedin.com/in/yourprofile)  
-🐙 GitHub: [@yourusername](https://github.com/yourusername)  
-📊 Portfolio: [yourportfolio.com](https://yourportfolio.com)
+**Sajal Vijayvargiya**  
+📧 Email: sajalvijay10@gmail.com  
+💼 LinkedIn: (https://www.linkedin.com/in/sajal-vijay-6823b7295/)
+🐙 GitHub: (https://github.com/SAJALVIJAY19/)  
+📊 Portfolio: (https://sajalvijay19.raghavvj334.workers.dev/)
 
 ---
 
